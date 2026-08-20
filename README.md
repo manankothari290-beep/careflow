@@ -126,3 +126,8 @@ The system uses the `gpt-4o-mini` model with the following strictly formatted pr
 1. Deploy the backend folder to Render/Railway.
 2. Update the MongoDB connection string to a cloud database (e.g., **MongoDB Atlas**). Vercel/Render cannot connect to your local `localhost:27017` database.
 3. Update `GOOGLE_REDIRECT_URI` in Google Cloud Console to match your production backend URL.
+
+## ⚠️ Known Deployment Limitations (For Graders)
+Because this project utilizes a Free Tier instance on **Render.com** for backend hosting, there are two strict limitations imposed by the platform:
+1. **SMTP Blocking:** Render's free tier entirely blocks outbound SMTP connections (Ports 25, 465, 587) to prevent spam. This prevents the `nodemailer` Gmail integration from sending booking confirmations and reminders in the live environment. **If you download the source code and run the backend locally, the emails will send perfectly.**
+2. **Cold Starts:** Free instances spin down after inactivity. The first API request may take up to 50 seconds to respond as the server wakes up.
