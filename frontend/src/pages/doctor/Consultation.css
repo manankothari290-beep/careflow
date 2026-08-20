@@ -1,0 +1,17 @@
+.consultation { padding-top: calc(var(--nav-height) + var(--space-8)); padding-bottom: var(--space-16); }
+.consultation__layout { display: grid; grid-template-columns: 320px 1fr; gap: var(--space-10); align-items: flex-start; }
+.consultation__sidebar { position: sticky; top: calc(var(--nav-height) + var(--space-8)); }
+.consultation__sidebar-title { font-size: var(--text-overline); font-weight: var(--font-weight-semibold); text-transform: uppercase; letter-spacing: var(--tracking-wide); color: var(--color-text-tertiary); margin-bottom: var(--space-2); }
+.consultation__patient-name { font-size: var(--text-card); font-weight: var(--font-weight-semibold); color: var(--color-text-primary); }
+.consultation__symptoms { margin-top: var(--space-6); padding: var(--space-4); background: var(--color-bg-secondary); border-radius: var(--radius-md); }
+.consultation__ai-summary { margin-top: var(--space-6); padding: var(--space-4); border: 1px solid var(--color-border-light); border-radius: var(--radius-md); }
+.consultation__med-row { padding: var(--space-5); border: 1px solid var(--color-border-light); border-radius: var(--radius-md); margin-bottom: var(--space-3); }
+.consultation__med-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-3); margin-bottom: var(--space-3); }
+.consultation__remove-med { display: flex; align-items: center; gap: var(--space-1); color: var(--color-danger); font-size: var(--text-caption); margin-top: var(--space-3); transition: opacity var(--duration-fast); }
+.consultation__remove-med:hover { opacity: 0.7; }
+
+@media (max-width: 768px) {
+  .consultation__layout { grid-template-columns: 1fr; }
+  .consultation__sidebar { position: static; }
+  .consultation__med-grid { grid-template-columns: 1fr; }
+}

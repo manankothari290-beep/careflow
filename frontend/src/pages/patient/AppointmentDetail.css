@@ -1,0 +1,27 @@
+.apt-detail { padding-top: calc(var(--nav-height) + var(--space-8)); padding-bottom: var(--space-16); }
+.apt-detail__header { margin-bottom: var(--space-8); }
+.apt-detail__status { font-size: var(--text-overline); font-weight: var(--font-weight-semibold); padding: var(--space-1) var(--space-3); border-radius: var(--radius-sm); letter-spacing: var(--tracking-wide); }
+.apt-detail__status--confirmed { background: var(--color-success-light); color: var(--color-success); }
+.apt-detail__status--completed { background: var(--color-accent-light); color: var(--color-accent); }
+.apt-detail__status--cancelled { background: var(--color-danger-light); color: var(--color-danger); }
+.apt-detail__status--held { background: var(--color-warning-light); color: var(--color-warning); }
+
+.apt-detail__grid { display: flex; flex-direction: column; gap: var(--space-6); max-width: 680px; }
+.apt-detail__info { padding: var(--space-6); background: var(--color-bg-secondary); border-radius: var(--radius-lg); }
+.apt-detail__row { display: flex; justify-content: space-between; padding: var(--space-2) 0; }
+.apt-detail__label { font-size: var(--text-body-sm); color: var(--color-text-tertiary); display: block; margin-bottom: var(--space-2); }
+.apt-detail__value { font-size: var(--text-body-sm); font-weight: var(--font-weight-medium); color: var(--color-text-primary); }
+
+.apt-detail__panel { padding: var(--space-6); border: 1px solid var(--color-border-light); border-radius: var(--radius-lg); }
+.apt-detail__panel-title { font-size: var(--text-body); font-weight: var(--font-weight-semibold); color: var(--color-text-primary); margin-bottom: var(--space-4); }
+
+.apt-detail__actions { margin-top: var(--space-8); }
+
+.med-table { margin-top: var(--space-3); }
+.med-table__row { display: flex; justify-content: space-between; padding: var(--space-3) 0; border-bottom: 1px solid var(--color-border-light); }
+.med-table__row:last-child { border-bottom: none; }
+.med-table__name { font-size: var(--text-body-sm); font-weight: var(--font-weight-medium); color: var(--color-text-primary); }
+.med-table__schedule { font-size: var(--text-body-sm); color: var(--color-text-secondary); }
+
+.med-row { padding: var(--space-3) 0; border-bottom: 1px solid var(--color-border-light); }
+.med-row:last-child { border-bottom: none; }

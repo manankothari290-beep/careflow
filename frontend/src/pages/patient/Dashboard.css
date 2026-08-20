@@ -1,0 +1,30 @@
+.dashboard { padding-top: calc(var(--nav-height) + var(--space-12)); padding-bottom: var(--space-16); }
+.dashboard__header { margin-bottom: var(--space-12); }
+.dashboard__section { margin-bottom: var(--space-10); }
+.dashboard__section-title { font-size: var(--text-body); font-weight: var(--font-weight-semibold); color: var(--color-text-tertiary); text-transform: uppercase; letter-spacing: var(--tracking-wide); font-size: var(--text-overline); margin-bottom: var(--space-4); }
+
+/* Appointment card */
+.apt-card { display: block; padding: var(--space-6); border: 1px solid var(--color-border-light); border-radius: var(--radius-lg); transition: border-color var(--duration-fast) var(--ease-out), box-shadow var(--duration-fast) var(--ease-out); }
+.apt-card:hover { border-color: var(--color-border); box-shadow: var(--shadow-md); }
+.apt-card--featured { background: var(--color-bg-secondary); }
+.apt-card__top { margin-bottom: var(--space-4); }
+.apt-card__tag { font-size: var(--text-overline); font-weight: var(--font-weight-semibold); color: var(--color-accent); letter-spacing: var(--tracking-wide); }
+.apt-card__body { display: flex; justify-content: space-between; align-items: center; }
+.apt-card__doctor { font-size: var(--text-card); font-weight: var(--font-weight-semibold); color: var(--color-text-primary); }
+.apt-card__spec { font-size: var(--text-body-sm); color: var(--color-text-secondary); margin-top: var(--space-1); }
+.apt-card__arrow { color: var(--color-text-tertiary); }
+
+/* Timeline */
+.timeline { position: relative; padding-left: var(--space-6); }
+.timeline::before { content: ''; position: absolute; left: 5px; top: 8px; bottom: 8px; width: 1px; background: var(--color-border-light); }
+.timeline__item { display: block; position: relative; padding: var(--space-4) 0; transition: opacity var(--duration-fast); }
+.timeline__item:hover { opacity: 0.8; }
+.timeline__dot { position: absolute; left: calc(-1 * var(--space-6) + 1px); top: 22px; width: 9px; height: 9px; border-radius: 50%; background: var(--color-border); border: 2px solid var(--color-bg-primary); }
+.timeline__content { display: flex; flex-direction: column; gap: var(--space-1); }
+.timeline__date { font-size: var(--text-caption); font-weight: var(--font-weight-semibold); color: var(--color-text-primary); }
+.timeline__text { font-size: var(--text-body-sm); color: var(--color-text-secondary); }
+.timeline__detail { font-size: var(--text-caption); color: var(--color-text-tertiary); }
+
+/* Empty state */
+.empty-state { text-align: center; padding: var(--space-10); border: 1px dashed var(--color-border-light); border-radius: var(--radius-lg); }
+.empty-state__text { font-size: var(--text-body); color: var(--color-text-secondary); margin-bottom: var(--space-4); }
